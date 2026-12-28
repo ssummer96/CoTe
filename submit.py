@@ -13,7 +13,7 @@ from new_problem import PROJECT
 README = PROJECT / "README.md"
 START = "<!-- BOJ:START -->"
 END = "<!-- BOJ:END -->"
-BASE = "https://www.acmicpc.net/problem/"
+BASE = "https://acmicpc.net/problem/"
 
 
 def git(*args):
@@ -23,7 +23,8 @@ def git(*args):
 def fetch_title(number):
     try:
         page = subprocess.check_output(
-            ["curl", "-fsS", "--max-time", "10", BASE + number], encoding="utf-8"
+            ["curl", "-fsSL", "--proto", "=https", "--max-time", "10", BASE + number],
+            encoding="utf-8",
         )
         match = re.search(rf"<title>\s*{number}번\s*:\s*(.*?)</title>", page, re.I | re.S)
         if match:

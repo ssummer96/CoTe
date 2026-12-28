@@ -1,0 +1,17 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Java
+*.class
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local files
+.DS_Store
+.env
+.env.*

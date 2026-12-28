@@ -3,13 +3,14 @@
 Java로 푼 [백준 온라인 저지](https://acmicpc.net/) 문제를 기록합니다. 문제명을 누르면 원문으로, **Java**를 누르면 풀이 코드로 이동합니다.
 
 <!-- BOJ:START -->
-## 풀이 목록 · 3문제
+## 풀이 목록 · 4문제
 
 | 번호 | 문제 | 분류 | 풀이 |
 | ---: | --- | --- | :---: |
 | 10807 | [개수 세기](https://acmicpc.net/problem/10807) | 배열 | [Java](src/10807/Main.java) |
 | 10810 | [공 넣기](https://acmicpc.net/problem/10810) | 배열 | [Java](src/10810/Main.java) |
 | 10813 | [공 바꾸기](https://acmicpc.net/problem/10813) | 배열 | [Java](src/10813/Main.java) |
+| 11382 | [꼬마 정민](https://acmicpc.net/problem/11382) | 사칙연산 | [Java](src/11382/Main.java) |
 <!-- BOJ:END -->
 
 ## 문제 풀기
